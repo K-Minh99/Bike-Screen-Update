@@ -2,14 +2,14 @@
 
 OTA artifacts for TPMS Main, ESP32 with the screenBike 8 MiB partition layout.
 
-- Firmware: **v1.2.34**, build **2026112603**.
-- Binary size: **2546880 bytes**.
+- Firmware: **v1.2.35**, build **2026120101**.
+- Binary size: **2546976 bytes**.
 - Compatible SUB protocol: **2**.
 - Firmware source is maintained locally and is not published here.
 
 ## Current release
 
-TPMS parked display: keep the last pressure, temperature and sensor battery dim after a trip; parked wake-ups refresh those values without marking them live. Each tire returns to normal on a fresh packet in the current trip; NO SIG follows 10 minutes of actual BLE scanning without a packet. AP and deep sleep do not advance that timer.
+AP display selection now opens on the saved screens, shows the active screen above the list, and avoids temporarily marking Compact as selected before settings load. SHT40 display and sensor flow remain in the Main firmware.
 
 AP Display settings let you choose any of 34 live screens: Compact/Trend plus
 15 new pairs, including calendar, clocks, instruments and voltage dashboards.
@@ -44,7 +44,7 @@ and SHA-256. Its firmware URL is pinned to an immutable commit so a newer
 publication cannot change a download already being installed. Main verifies
 HTTPS, size and SHA-256 before selecting the new application partition.
 
-Current binary SHA-256: `56a90b8c40da6952799022691a6a140bda9ed0add4d23e92fce0df3040904fa5`.
+Current binary SHA-256: `00d69a29425b27ae73b4b893d04e7404745df0119db3ee10cb0e7de8466bd75b`.
 
 This build was compiled for Main. Successful OTA and Wi-Fi/AP behavior still
 need confirmation on the actual board.

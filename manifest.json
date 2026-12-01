@@ -2,12 +2,12 @@
   "schema": 1,
   "project": "TPMS",
   "board": "screenBike-esp32-8mb",
-  "version": "v1.2.34",
-  "build": 2026112603,
+  "version": "v1.2.35",
+  "build": 2026120101,
   "sub_protocol": 2,
-  "size": 2546880,
-  "sha256": "56a90b8c40da6952799022691a6a140bda9ed0add4d23e92fce0df3040904fa5",
-  "url": "https://raw.githubusercontent.com/K-Minh99/Bike-Screen-Update/44593e4b1c69dd204fb47997c2be99521d43e543/firmware.bin",
-  "released_at": "2026-11-25T18:35:31+00:00",
-  "notes": "TPMS parked display: keep the last pressure, temperature and sensor battery dim after a trip; parked wake-ups refresh those values without marking them live. Each tire returns to normal on a fresh packet in the current trip; NO SIG follows 10 minutes of actual BLE scanning without a packet. AP and deep sleep do not advance that timer."
+  "size": 2546976,
+  "sha256": "00d69a29425b27ae73b4b893d04e7404745df0119db3ee10cb0e7de8466bd75b",
+  "url": "https://raw.githubusercontent.com/K-Minh99/Bike-Screen-Update/ce54d608665377f9cd3bee84d993d91c07eec094/firmware.bin",
+  "released_at": "2026-12-01T05:41:42+00:00",
+  "notes": "AP display selection now opens on the saved screens, shows the active screen above the list, and avoids temporarily marking Compact as selected before settings load. SHT40 display and sensor flow remain in the Main firmware."
 }
