@@ -2,12 +2,12 @@
   "schema": 1,
   "project": "TPMS",
   "board": "screenBike-esp32-8mb",
-  "version": "v1.2.35",
-  "build": 2026120101,
+  "version": "v1.2.36",
+  "build": 2026120501,
   "sub_protocol": 2,
-  "size": 2546976,
-  "sha256": "00d69a29425b27ae73b4b893d04e7404745df0119db3ee10cb0e7de8466bd75b",
-  "url": "https://raw.githubusercontent.com/K-Minh99/Bike-Screen-Update/ce54d608665377f9cd3bee84d993d91c07eec094/firmware.bin",
-  "released_at": "2026-12-01T05:41:42+00:00",
-  "notes": "AP display selection now opens on the saved screens, shows the active screen above the list, and avoids temporarily marking Compact as selected before settings load. SHT40 display and sensor flow remain in the Main firmware."
+  "size": 2587728,
+  "sha256": "69a882d0ccf6809235247874e46e9045e1caa3f4caf682ea1029c84c67158377",
+  "url": "https://raw.githubusercontent.com/K-Minh99/Bike-Screen-Update/60239de289b891ff744c4d00a5a4c571bfe251ef/firmware.bin",
+  "released_at": "2026-12-05T04:47:23+00:00",
+  "notes": "Add three thermal dashboard pairs (16-18): thermal graph, quick temperature readings with individual trends, and shared T1/T2 comparison with trip time. Each first screen shows V1/V2, both TPMS sensors, T1/T2 and trip time. All retain SHT40 ambient temperature/humidity, RTC, battery and Bluetooth/Wi-Fi status. Real trip samples drive the temperature charts with adaptive 30s-to-10min windows and gaps for invalid data. AP now supports 20 styles/40 screens; existing settings and pressure units migrate to the new configuration."
 }
