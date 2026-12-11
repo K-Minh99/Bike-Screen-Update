@@ -2,12 +2,12 @@
   "schema": 1,
   "project": "TPMS",
   "board": "screenBike-esp32-8mb",
-  "version": "v1.2.36",
-  "build": 2026120501,
+  "version": "v1.2.37",
+  "build": 2026121101,
   "sub_protocol": 2,
-  "size": 2587728,
-  "sha256": "69a882d0ccf6809235247874e46e9045e1caa3f4caf682ea1029c84c67158377",
-  "url": "https://raw.githubusercontent.com/K-Minh99/Bike-Screen-Update/60239de289b891ff744c4d00a5a4c571bfe251ef/firmware.bin",
-  "released_at": "2026-12-05T04:47:23+00:00",
-  "notes": "Add three thermal dashboard pairs (16-18): thermal graph, quick temperature readings with individual trends, and shared T1/T2 comparison with trip time. Each first screen shows V1/V2, both TPMS sensors, T1/T2 and trip time. All retain SHT40 ambient temperature/humidity, RTC, battery and Bluetooth/Wi-Fi status. Real trip samples drive the temperature charts with adaptive 30s-to-10min windows and gaps for invalid data. AP now supports 20 styles/40 screens; existing settings and pressure units migrate to the new configuration."
+  "size": 2589248,
+  "sha256": "6b4a4b3961f488666497e1d5a8da5fe6d5912a69afcde91b8f96888c6194e4e4",
+  "url": "https://raw.githubusercontent.com/K-Minh99/Bike-Screen-Update/39e5cf568dcdd99154e57914620e64b1554f6512/firmware.bin",
+  "released_at": "2026-12-11T13:47:57+00:00",
+  "notes": "Calibrate Main battery percentage for the installed 1200 mAh cell using measured charge/discharge cycles. Replace the discharge curve, remove the long 100-percent discharge hold, and retain 0 percent at 3.00 V raw ADC. Use stage-dependent charging compensation with bounded learning from valid unplug windows and an observed-time CV taper. Smooth plug/unplug transitions; confirm full charge from the charger IC; reconcile fresh voltage after sleep/reset. Sample every 5 seconds on external power and every 30 seconds on battery, with fast edge/low-voltage checks. Includes the validated synchronized NimBLE timer shutdown fix for reliable BLE-to-AP transitions. Keeps all 40 screens, three thermal chart pairs, SHT40, saved settings, and history. Percentage remains a voltage-based estimate and needs independent validation on the next real cycle."
 }

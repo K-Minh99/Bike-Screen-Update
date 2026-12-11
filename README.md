@@ -2,14 +2,14 @@
 
 OTA artifacts for TPMS Main, ESP32 with the screenBike 8 MiB partition layout.
 
-- Firmware: **v1.2.36**, build **2026120501**.
-- Binary size: **2587728 bytes**.
+- Firmware: **v1.2.37**, build **2026121101**.
+- Binary size: **2589248 bytes**.
 - Compatible SUB protocol: **2**.
 - Firmware source is maintained locally and is not published here.
 
 ## Current release
 
-Add three thermal dashboard pairs (16-18): thermal graph, quick temperature readings with individual trends, and shared T1/T2 comparison with trip time. Each first screen shows V1/V2, both TPMS sensors, T1/T2 and trip time. All retain SHT40 ambient temperature/humidity, RTC, battery and Bluetooth/Wi-Fi status. Real trip samples drive the temperature charts with adaptive 30s-to-10min windows and gaps for invalid data. AP now supports 20 styles/40 screens; existing settings and pressure units migrate to the new configuration.
+Calibrate Main battery percentage for the installed 1200 mAh cell using measured charge/discharge cycles. Replace the discharge curve, remove the long 100-percent discharge hold, and retain 0 percent at 3.00 V raw ADC. Use stage-dependent charging compensation with bounded learning from valid unplug windows and an observed-time CV taper. Smooth plug/unplug transitions; confirm full charge from the charger IC; reconcile fresh voltage after sleep/reset. Sample every 5 seconds on external power and every 30 seconds on battery, with fast edge/low-voltage checks. Includes the validated synchronized NimBLE timer shutdown fix for reliable BLE-to-AP transitions. Keeps all 40 screens, three thermal chart pairs, SHT40, saved settings, and history. Percentage remains a voltage-based estimate and needs independent validation on the next real cycle.
 
 AP Display settings let you choose any of 40 live screens: Compact/Trend plus
 18 additional pairs, including calendar, clocks, instruments, voltage dashboards and three thermal chart pairs.
@@ -44,7 +44,7 @@ and SHA-256. Its firmware URL is pinned to an immutable commit so a newer
 publication cannot change a download already being installed. Main verifies
 HTTPS, size and SHA-256 before selecting the new application partition.
 
-Current binary SHA-256: `69a882d0ccf6809235247874e46e9045e1caa3f4caf682ea1029c84c67158377`.
+Current binary SHA-256: `6b4a4b3961f488666497e1d5a8da5fe6d5912a69afcde91b8f96888c6194e4e4`.
 
 This build was compiled for Main. Successful OTA and Wi-Fi/AP behavior still
 need confirmation on the actual board.
