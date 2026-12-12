@@ -2,12 +2,12 @@
   "schema": 1,
   "project": "TPMS",
   "board": "screenBike-esp32-8mb",
-  "version": "v1.2.40",
-  "build": 2026121202,
+  "version": "v1.2.41",
+  "build": 2026121203,
   "sub_protocol": 2,
-  "size": 2599952,
-  "sha256": "38b82d244a94973574f1b1331b750b3c8eb2f0c09e3a9a011c139c61accaeae7",
-  "url": "https://raw.githubusercontent.com/K-Minh99/Bike-Screen-Update/fb592d8f21f551cc5b54859affef80b845b3de45/firmware.bin",
-  "released_at": "2026-12-12T05:58:42+00:00",
-  "notes": "Preserves SHT40 layouts, 1200 mAh battery calibration, SUB protocol 2 and existing settings/history. Defers OTA acceptance until startup tasks and first frame pass, retries IMU failures, retains battery/TPMS scan checkpoints across intentional resets/OTA, expires stale RTC readings and checks critical task/queue allocations. Filesystem faults are reported without automatic formatting."
+  "size": 2587808,
+  "sha256": "bf223477063965e8ba01be9475dcbdde8d0892796e8d89660a6bca1734341eeb",
+  "url": "https://raw.githubusercontent.com/K-Minh99/Bike-Screen-Update/d0eb820adde470721388efd73732cecc5a8a9d96/firmware.bin",
+  "released_at": "2026-12-12T08:45:39+00:00",
+  "notes": "Removes duplicate thermal comparison style 18 from the main flow and AP display picker (19 styles, 38 screens). Existing selections of style 18 migrate to the matching pages of style 16 while preserving settings and page durations. Refines the engine icon to match the reference and lowers it by 3 LCD pixels. Retains SHT40, 1200 mAh battery calibration, boot-health rollback safeguards, existing history format and SUB protocol 2."
 }
