@@ -2,14 +2,14 @@
 
 OTA artifacts for TPMS Main, ESP32 with the screenBike 8 MiB partition layout.
 
-- Firmware: **v1.2.39**, build **2026121104**.
-- Binary size: **2594688 bytes**.
+- Firmware: **v1.2.40**, build **2026121202**.
+- Binary size: **2599952 bytes**.
 - Compatible SUB protocol: **2**.
 - Firmware source is maintained locally and is not published here.
 
 ## Current release
 
-Retains 1200 mAh battery calibration and all SHT40 layouts. Corrects positive TLS socket error reporting, downloads GitHub firmware in validated 128 KiB ranges with bounded retry and SHA-256 verification, and recovers a stalled confirmed AP handoff through a one-shot direct-AP restart.
+Preserves SHT40 layouts, 1200 mAh battery calibration, SUB protocol 2 and existing settings/history. Defers OTA acceptance until startup tasks and first frame pass, retries IMU failures, retains battery/TPMS scan checkpoints across intentional resets/OTA, expires stale RTC readings and checks critical task/queue allocations. Filesystem faults are reported without automatic formatting.
 
 AP Display settings let you choose any of 40 live screens: Compact/Trend plus
 18 additional pairs, including calendar, clocks, instruments, voltage dashboards and three thermal chart pairs.
@@ -44,7 +44,7 @@ and SHA-256. Its firmware URL is pinned to an immutable commit so a newer
 publication cannot change a download already being installed. Main verifies
 HTTPS, size and SHA-256 before selecting the new application partition.
 
-Current binary SHA-256: `82c38ca3b14bec3b194f272db035e82c4c870d91e6c7b1cf34da8b0dd44eb9f7`.
+Current binary SHA-256: `38b82d244a94973574f1b1331b750b3c8eb2f0c09e3a9a011c139c61accaeae7`.
 
 This build was compiled for Main. Successful OTA and Wi-Fi/AP behavior still
 need confirmation on the actual board.

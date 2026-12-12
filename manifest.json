@@ -2,12 +2,12 @@
   "schema": 1,
   "project": "TPMS",
   "board": "screenBike-esp32-8mb",
-  "version": "v1.2.39",
-  "build": 2026121104,
+  "version": "v1.2.40",
+  "build": 2026121202,
   "sub_protocol": 2,
-  "size": 2594688,
-  "sha256": "82c38ca3b14bec3b194f272db035e82c4c870d91e6c7b1cf34da8b0dd44eb9f7",
-  "url": "https://raw.githubusercontent.com/K-Minh99/Bike-Screen-Update/524a5bc757a5762c10f5196679cafd3b8eafa3ae/firmware.bin",
-  "released_at": "2026-12-11T15:49:43+00:00",
-  "notes": "Retains 1200 mAh battery calibration and all SHT40 layouts. Corrects positive TLS socket error reporting, downloads GitHub firmware in validated 128 KiB ranges with bounded retry and SHA-256 verification, and recovers a stalled confirmed AP handoff through a one-shot direct-AP restart."
+  "size": 2599952,
+  "sha256": "38b82d244a94973574f1b1331b750b3c8eb2f0c09e3a9a011c139c61accaeae7",
+  "url": "https://raw.githubusercontent.com/K-Minh99/Bike-Screen-Update/fb592d8f21f551cc5b54859affef80b845b3de45/firmware.bin",
+  "released_at": "2026-12-12T05:58:42+00:00",
+  "notes": "Preserves SHT40 layouts, 1200 mAh battery calibration, SUB protocol 2 and existing settings/history. Defers OTA acceptance until startup tasks and first frame pass, retries IMU failures, retains battery/TPMS scan checkpoints across intentional resets/OTA, expires stale RTC readings and checks critical task/queue allocations. Filesystem faults are reported without automatic formatting."
 }
