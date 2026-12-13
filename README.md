@@ -2,14 +2,14 @@
 
 OTA artifacts for TPMS Main, ESP32 with the screenBike 8 MiB partition layout.
 
-- Firmware: **v1.2.41**, build **2026121203**.
-- Binary size: **2587808 bytes**.
+- Firmware: **v1.2.42**, build **2026121301**.
+- Binary size: **2588544 bytes**.
 - Compatible SUB protocol: **2**.
 - Firmware source is maintained locally and is not published here.
 
 ## Current release
 
-Removes duplicate thermal comparison style 18 from the main flow and AP display picker (19 styles, 38 screens). Existing selections of style 18 migrate to the matching pages of style 16 while preserving settings and page durations. Refines the engine icon to match the reference and lowers it by 3 LCD pixels. Retains SHT40, 1200 mAh battery calibration, boot-health rollback safeguards, existing history format and SUB protocol 2.
+Fixes the battery percentage sticking across charger changes and short wake previews. Main samples battery voltage on charger-removal wake and gradually reconciles stable readings, including when SUB is absent. No periodic wake is added.
 
 AP Display settings let you choose any of 38 live screens: Compact/Trend plus
 17 additional pairs, including calendar, clocks, instruments, voltage dashboards and two thermal chart pairs.
@@ -44,7 +44,7 @@ and SHA-256. Its firmware URL is pinned to an immutable commit so a newer
 publication cannot change a download already being installed. Main verifies
 HTTPS, size and SHA-256 before selecting the new application partition.
 
-Current binary SHA-256: `bf223477063965e8ba01be9475dcbdde8d0892796e8d89660a6bca1734341eeb`.
+Current binary SHA-256: `fac7df1e5cd340c3349d2ad52a49fb227518a6603489fd67afa2c3268f9b133f`.
 
 This build was compiled for Main. Successful OTA and Wi-Fi/AP behavior still
 need confirmation on the actual board.

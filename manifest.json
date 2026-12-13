@@ -2,12 +2,12 @@
   "schema": 1,
   "project": "TPMS",
   "board": "screenBike-esp32-8mb",
-  "version": "v1.2.41",
-  "build": 2026121203,
+  "version": "v1.2.42",
+  "build": 2026121301,
   "sub_protocol": 2,
-  "size": 2587808,
-  "sha256": "bf223477063965e8ba01be9475dcbdde8d0892796e8d89660a6bca1734341eeb",
-  "url": "https://raw.githubusercontent.com/K-Minh99/Bike-Screen-Update/d0eb820adde470721388efd73732cecc5a8a9d96/firmware.bin",
-  "released_at": "2026-12-12T08:45:39+00:00",
-  "notes": "Removes duplicate thermal comparison style 18 from the main flow and AP display picker (19 styles, 38 screens). Existing selections of style 18 migrate to the matching pages of style 16 while preserving settings and page durations. Refines the engine icon to match the reference and lowers it by 3 LCD pixels. Retains SHT40, 1200 mAh battery calibration, boot-health rollback safeguards, existing history format and SUB protocol 2."
+  "size": 2588544,
+  "sha256": "fac7df1e5cd340c3349d2ad52a49fb227518a6603489fd67afa2c3268f9b133f",
+  "url": "https://raw.githubusercontent.com/K-Minh99/Bike-Screen-Update/e9466cb17e872fb89cd9db1cb7287084523917d3/firmware.bin",
+  "released_at": "2026-12-13T08:35:59+00:00",
+  "notes": "Fixes the battery percentage sticking across charger changes and short wake previews. Main samples battery voltage on charger-removal wake and gradually reconciles stable readings, including when SUB is absent. No periodic wake is added."
 }
